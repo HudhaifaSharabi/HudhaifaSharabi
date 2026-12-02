@@ -71,13 +71,14 @@
 <a href="https://www.google.com/search?q=https://github.com/HudhaifaSharabi/newlab-website-frontend"><strong>newlab-website-frontend</strong></a>
 <p>Modern client-facing web platform built with TypeScript and component-driven UI architecture.</p>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/Layer-Frontend-0EA5E9%3Fstyle%3Dflat-square" alt="Frontend" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
 </td>
 <td width="50%" valign="top">
 <a href="https://www.google.com/search?q=https://github.com/HudhaifaSharabi/newlab-website-admin"><strong>newlab-website-admin</strong></a>
 <p>Backend &amp; administrative control panel powering content workflows and platform operations.</p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/Layer-Backend-1E3A8A%3Fstyle%3Dflat-square" alt="Backend" />
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
 </td>
 </tr>
 <tr>
@@ -85,13 +86,15 @@
 <a href="https://www.google.com/search?q=https://github.com/HudhaifaSharabi/Shaghav-Store"><strong>Shaghav-Store</strong></a>
 <p>Full-stack e-commerce storefront featuring structured catalog management and checkout flows.</p>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/Domain-E--Commerce-0284C7%3Fstyle%3Dflat-square" alt="E-Commerce" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
 </td>
 <td width="50%" valign="top">
 <a href="https://www.google.com/search?q=https://github.com/HudhaifaSharabi/sayt-landing-page"><strong>sayt-landing-page</strong></a>
 <p>High-conversion responsive landing page engineered for speed and clean visual hierarchy.</p>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/Focus-UI%252FUX-0F172A%3Fstyle%3Dflat-square" alt="UI/UX" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
 </td>
 </tr>
 </table>
