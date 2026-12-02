@@ -6,32 +6,32 @@
 <!-- Animated Typing Subtitle -->
 <div align="center">
 <a href="https://github.com/HudhaifaSharabi">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Web+Developer;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js;Python+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Building+Clean%2C+Scalable+Web+Apps" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Web+Developer;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js;Python+%E2%80%A2+Django+%E2%80%A2+Frappe;Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Docker" alt="Typing SVG" />
 </a>
 </div>
 
 <!-- Live Badges & Connect -->
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=HudhaifaSharabi&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
-<a href="https://www.google.com/search?q=https://github.com/HudhaifaSharabi%3Ftab%3Dfollowers">
-<img src="https://img.shields.io/github/followers/HudhaifaSharabi?label=Followers&style=for-the-badge&color=1e3a8a" alt="GitHub Followers" />
+<a href="mailto:alsharabihudhaif@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://www.google.com/search?q=https://orcid.org/0009-0003-1160-8070">
 <img src="https://img.shields.io/badge/ORCID-0009--0003--1160--8070-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
 </a>
 </p>
 
-About Me
+👨‍💻 About Me
 
-I'm Hudhaifa Al-sharabi, a Full-Stack Web Developer focused on building fast, scalable, and user-centric web applications from end-to-end.
+I'm Hudhaifa Al-sharabi, a Full-Stack Web Developer focused on building fast, scalable, and user-centric web applications and business systems from end-to-end.
 
 Frontend Engineering: Crafting responsive, accessible interfaces with TypeScript, React, Next.js, and Tailwind CSS.
 
-Backend & APIs: Designing reliable services and data pipelines using Python (Django / FastAPI), Node.js (Express), PostgreSQL, and MySQL.
+Backend & Business Systems: Designing reliable APIs, workflows, and enterprise solutions using Python (Django / FastAPI / Frappe), Node.js (Express), PostgreSQL, and MySQL.
 
 Featured Work: Building full-stack platforms and storefronts including newlab-website-frontend, newlab-website-admin, Shaghav-Store, and sayt-landing-page.
 
-Tech Stack
+🛠️ Tech Stack
 
 <p align="center">
 <a href="https://skillicons.dev">
@@ -39,7 +39,12 @@ Tech Stack
 </a>
 </p>
 
-GitHub Live Analytics
+<p align="center">
+<img src="https://img.shields.io/badge/Frappe%20Framework-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" alt="Frappe Framework" />
+<img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" alt="ERPNext" />
+</p>
+
+📊 GitHub Live Analytics
 
 <p align="center">
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=HudhaifaSharabi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="HudhaifaSharabi's GitHub Stats" />
@@ -50,7 +55,7 @@ GitHub Live Analytics
 <img src="https://streak-stats.demolab.com?user=HudhaifaSharabi&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </p>
 
-Contribution Activity
+🐍 Contribution Activity
 
 <p align="center">
 <picture>
