@@ -1,12 +1,12 @@
 <!-- Animated Wave Header -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Hudhaifa%20Al-Sharabi&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20%26%20Systems%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hudhaifa Al-Sharabi Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Hudhaifa%20Al-Sharabi&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20and%20Systems%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hudhaifa Al-Sharabi Header" />
 </div>
 
 <!-- Animated Typing Subtitle -->
 <div align="center">
 <a href="https://github.com/HudhaifaSharabi">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Web+%26+Systems+Developer;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js;Python+%E2%80%A2+Frappe+%E2%80%A2+Three.js+%E2%80%A2+GSAP;Open+to+UAE+%26+Qatar+Tech+Roles" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Web+Developer;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js;Python+%E2%80%A2+Frappe+%E2%80%A2+Three.js+%E2%80%A2+GSAP;Open+to+UAE+and+Qatar+Roles" alt="Typing SVG" />
 </a>
 </div>
 
